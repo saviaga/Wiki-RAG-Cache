@@ -1,0 +1,120 @@
+# Environment variables and secrets
+.env
+*.env
+
+# Model files and directories
+models/
+llama-2-7b-chat-hf/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.ggml
+*.gguf
+*.tar
+*.tar.*
+*.zip
+*.7z
+*.npz
+*.npy
+*.h5
+*.onnx
+*.pb
+*.joblib
+*.pickle
+*.pkl
+*.lfs.*
+*.msgpack
+*.bz2
+*.xz
+*.zst
+*.tflite
+*.wasm
+*.mlmodel
+*.parquet
+*.arrow
+*.ftz
+*.ot
+*.rar
+*.ckpt
+*.tfevents*
+
+# Vector store and cached data
+data/
+!data/.gitkeep
+*.faiss
+*.pkl
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+egss/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.env/
+.venv/
+.rag-cache/
+rag/
+get-pip.py
+.env.example
+.env.txt
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+log/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+# Documentation
+docs/_build/
+site/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Local development
+*.local
+.local/
+
+# SSH Keys
+*.pub
+*.pem
+*.key
+
+# Misc
+saviaga.txt 
